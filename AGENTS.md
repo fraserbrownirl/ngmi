@@ -96,3 +96,5 @@ Live-service posture:
 - Any route that signs with the server key, writes a store the settle path reads, or posts to X is authenticated and rate-limited (see `.cursor/rules/off-chain-privileged-routes.mdc`).
 - Faucet and demo routes are env-gated and verified off in production; `ADMIN_TOKEN` is set.
 - Never `solana program close` — on any cluster. Redeploys upgrade in place onto the same id.
+
+Go-to-market notes (not engineering) live in ATLAS.md, GTM.md and LOG.md; coding agents can ignore them.
